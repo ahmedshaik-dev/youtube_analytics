@@ -1,0 +1,7 @@
+{
+  "News": ["news", "breaking", "live", "update", "today"],
+  "Entertainment": ["funny", "comedy", "prank", "challenge"],
+  "Music": ["song", "music", "audio", "lyrics", "album"],
+  "Education": ["learn", "tutorial", "how to", "explain", "guide"],
+  "Sports": ["cricket", "football", "match", "highlights", "ipl"]
+}
